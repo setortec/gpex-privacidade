@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade | GPEx</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #0F172A;
+            --bg-card: #1E293B;
+            --text-primary: #FFFFFF;
+            --text-secondary: #94A3B8;
+            --text-body: #cbd5e1;
+            --color-red: #EF4444;
+            --color-yellow: #F59E0B;
+            --color-green: #10B981;
+            --border: #334155;
+            --radius: 16px;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+
+        .wrapper {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .semaforo-header {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .luz {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+        }
+        .luz.vermelha { background-color: var(--color-red); box-shadow: 0 0 15px var(--color-red); }
+        .luz.amarela { background-color: var(--color-yellow); box-shadow: 0 0 15px var(--color-yellow); }
+        .luz.verde { background-color: var(--color-green); box-shadow: 0 0 15px var(--color-green); }
+
+        h1 {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin: 0 0 8px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background-color: var(--text-secondary);
+        }
+
+        .card.card-escopo::before { background-color: var(--color-green); }
+        .card.card-coleta::before { background-color: var(--color-red); }
+        .card.card-tratamento::before { background-color: var(--color-yellow); }
+        .card.card-compartilhamento::before { background-color: var(--color-green); }
+        .card.card-isencao::before { background-color: var(--color-red); }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.25rem;
+            color: var(--text-primary);
+        }
+
+        .card p, .card li {
+            color: var(--text-body);
+            font-size: 0.95rem;
+        }
+
+        .card ul {
+            padding-left: 20px;
+        }
+
+        .card li {
+            margin-bottom: 12px;
+        }
+
+        .callout {
+            border-left: 4px solid var(--color-yellow);
+            padding: 15px 20px;
+            background: rgba(245, 158, 11, 0.06);
+            border-radius: 4px;
+            margin: 15px 0 0 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="semaforo-header">
+            <div class="luz vermelha"></div>
+            <div class="luz amarela"></div>
+            <div class="luz verde"></div>
+        </div>
+        
+        <h1>Política de Privacidade – GPEx</h1>
+        <p class="subtitle">Informações sobre o tratamento de dados no aplicativo GPEx.<br>Última atualização: 26 de junho de 2026</p>
+
+        <div class="card card-escopo">
+            <h3>Escopo e Finalidade</h3>
+            <p>Prezado usuário,</p>
+            <p>Agradecemos por utilizar o GPEx. O presente documento tem como finalidade esclarecer, de maneira objetiva e transparente, quais permissões o aplicativo solicita e de que forma as informações exibidas na tela do seu dispositivo são processadas durante o uso.</p>
+            <p>Esta política é válida exclusivamente para o aplicativo GPEx obtido por meio da Google Play Store. A utilização de versões adquiridas por canais não oficiais não está amparada por esta Política de Privacidade.</p>
+        </div>
+
+        <div class="card card-coleta">
+            <h3>1. Informações Acessadas pelo Aplicativo</h3>
+            <ul>
+                <li><strong>Captura de tela para leitura de ofertas:</strong> O GPEx utiliza o Serviço de Acessibilidade do Android (AccessibilityService) para realizar capturas de tela em momentos específicos, com o propósito exclusivo de identificar e extrair dados textuais das ofertas de viagens exibidas pelos aplicativos de transporte de passageiros compatíveis.</li>
+                <li><strong>Reconhecimento Óptico de Caracteres (OCR):</strong> A partir da captura, o aplicativo executa o reconhecimento de texto (OCR) por meio da biblioteca Google ML Kit, processando valores como distância, tempo estimado e valor da corrida para gerar os indicadores de rentabilidade exibidos no semáforo.</li>
+                <li><strong>Cadastro e login:</strong> O GPEx não exige criação de conta, login, cadastro de e-mail ou fornecimento de qualquer dado pessoal para o seu funcionamento.</li>
+            </ul>
+        </div>
+
+        <div class="card card-tratamento">
+            <h3>2. Como as Informações São Processadas</h3>
+            <ul>
+                <li><strong>Processamento integralmente local:</strong> Todas as etapas de captura, leitura e cálculo são executadas localmente na memória do próprio dispositivo do usuário, sem qualquer transmissão de dados para servidores externos ou para a nuvem.</li>
+                <li><strong>Descarte imediato:</strong> As imagens capturadas e os textos reconhecidos são utilizados exclusivamente para o cálculo em tempo real e descartados da memória do aparelho em milissegundos, logo após a exibição do resultado no semáforo.</li>
+                <li><strong>Armazenamento local de preferências:</strong> As configurações definidas pelo usuário (como parâmetros de custo e limiares do semáforo) são salvas localmente no dispositivo por meio de SharedPreferences do Android. Esses dados não contêm informações pessoais e não são transmitidos externamente.</li>
+            </ul>
+        </div>
+
+        <div class="card card-compartilhamento">
+            <h3>3. Compartilhamento de Dados com Terceiros</h3>
+            <p>O GPEx <strong>não compartilha, não vende e não transfere</strong> quaisquer dados do usuário para terceiros, parceiros comerciais, redes de publicidade ou servidores externos.</p>
+            <p>O aplicativo não possui sistema de anúncios, não integra SDKs de rastreamento e não realiza coleta analítica de comportamento de uso.</p>
+        </div>
+
+        <div class="card">
+            <h3>4. Permissões Solicitadas</h3>
+            <p>O GPEx solicita as seguintes permissões do sistema Android, todas indispensáveis ao seu funcionamento:</p>
+            <ul>
+                <li><strong>Serviço de Acessibilidade:</strong> Utilizado para capturar e interpretar as informações textuais das ofertas de viagens, permitindo o cálculo automatizado de rentabilidade.</li>
+                <li><strong>Sobreposição de tela (System Alert Window):</strong> Necessário para exibir o menu flutuante e o semáforo de ganhos sobre a interface de outros aplicativos.</li>
+                <li><strong>Ignorar otimização de bateria:</strong> Garante que o serviço de leitura permaneça ativo em segundo plano sem ser encerrado pelo sistema operacional.</li>
+                <li><strong>Notificações:</strong> Permite a exibição dos resumos de oferta no painel de notificações do dispositivo.</li>
+            </ul>
+        </div>
+
+        <div class="card card-isencao">
+            <h3>5. Isenção de Responsabilidade</h3>
+            <div class="callout">
+                <p>O GPEx é uma ferramenta auxiliar de cálculo e análise de ofertas. O desenvolvedor <strong>não garante</strong> a disponibilidade contínua do serviço, a ausência de falhas ou a compatibilidade integral com todos os dispositivos e versões dos aplicativos de transporte.</p>
+                <p>A utilização do aplicativo é de inteira responsabilidade do usuário. O GPEx <strong>não se responsabiliza por perdas financeiras, oportunidades não aproveitadas, falhas operacionais ou quaisquer danos diretos ou indiretos</strong> decorrentes do uso ou da impossibilidade de uso do aplicativo.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>6. Contato</h3>
+            <p>Caso tenha dúvidas, sugestões ou necessite de esclarecimentos adicionais sobre esta Política de Privacidade, entre em contato por meio do e-mail de suporte disponibilizado na ficha oficial do aplicativo na Google Play Store.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 GPEx. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
