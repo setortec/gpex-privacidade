@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -109,6 +109,11 @@
             margin-bottom: 12px;
         }
 
+        .card a {
+            color: #60A5FA;
+            text-decoration: underline;
+        }
+
         .callout {
             border-left: 4px solid var(--color-yellow);
             padding: 15px 20px;
@@ -140,12 +145,12 @@
         </div>
         
         <h1>Política de Privacidade – GPEx</h1>
-        <p class="subtitle">Informações sobre o tratamento de dados no aplicativo GPEx.<br>Última atualização: 26 de junho de 2026</p>
+        <p class="subtitle">Informações sobre o tratamento de dados no aplicativo GPEx.<br>Última atualização: 14 de dezembro de 2026</p>
 
         <div class="card card-escopo">
             <h3>Escopo e Finalidade</h3>
             <p>Prezado usuário,</p>
-            <p>Agradecemos por utilizar o GPEx. O presente documento tem como finalidade esclarecer, de maneira objetiva e transparente, quais permissões o aplicativo solicita e de que forma as informações exibidas na tela do seu dispositivo são processadas durante o uso.</p>
+            <p>Agradecemos por utilizar o GPEx. O presente documento tem como finalidade esclarecer, de maneira objetiva e transparente, quais permissões o aplicativo solicita, como as informações exibidas na tela são processadas e como funcionam os anúncios que mantêm o aplicativo gratuito.</p>
             <p>Esta política é válida exclusivamente para o aplicativo GPEx obtido por meio da Google Play Store. A utilização de versões adquiridas por canais não oficiais não está amparada por esta Política de Privacidade.</p>
         </div>
 
@@ -154,33 +159,40 @@
             <ul>
                 <li><strong>Captura de tela para leitura de ofertas:</strong> O GPEx utiliza o Serviço de Acessibilidade do Android (AccessibilityService) para realizar capturas de tela em momentos específicos, com o propósito exclusivo de identificar e extrair dados textuais das ofertas de viagens exibidas pelos aplicativos de transporte de passageiros compatíveis.</li>
                 <li><strong>Reconhecimento Óptico de Caracteres (OCR):</strong> A partir da captura, o aplicativo executa o reconhecimento de texto (OCR) por meio da biblioteca Google ML Kit, processando valores como distância, tempo estimado e valor da corrida para gerar os indicadores de rentabilidade exibidos no semáforo.</li>
-                <li><strong>Cadastro e login:</strong> O GPEx não exige criação de conta, login, cadastro de e-mail ou fornecimento de qualquer dado pessoal para o seu funcionamento.</li>
+                <li><strong>Cadastro e login:</strong> O GPEx não exige criação de conta, login, nome, telefone ou cadastro de e-mail para o seu funcionamento.</li>
+                <li><strong>Identificador técnico de instalação:</strong> O aplicativo pode registrar um identificador técnico anônimo do dispositivo (Android ID) exclusivamente para controle técnico de instalação e compatibilidade de versões.</li>
             </ul>
         </div>
 
         <div class="card card-tratamento">
-            <h3>2. Como as Informações São Processadas</h3>
+            <h3>2. Como as Informações da Tela São Processadas</h3>
             <ul>
-                <li><strong>Processamento integralmente local:</strong> Todas as etapas de captura, leitura e cálculo são executadas localmente na memória do próprio dispositivo do usuário, sem qualquer transmissão de dados para servidores externos ou para a nuvem.</li>
+                <li><strong>Processamento integralmente local:</strong> Todas as etapas de captura, leitura de texto (OCR) e cálculo de rentabilidade são executadas localmente na memória do próprio dispositivo do usuário, sem qualquer transmissão desses dados para servidores externos ou redes de anúncios.</li>
                 <li><strong>Descarte imediato:</strong> As imagens capturadas e os textos reconhecidos são utilizados exclusivamente para o cálculo em tempo real e descartados da memória do aparelho em milissegundos, logo após a exibição do resultado no semáforo.</li>
                 <li><strong>Armazenamento local de preferências:</strong> As configurações definidas pelo usuário (como parâmetros de custo e limiares do semáforo) são salvas localmente no dispositivo por meio de SharedPreferences do Android. Esses dados não contêm informações pessoais e não são transmitidos externamente.</li>
             </ul>
         </div>
 
         <div class="card card-compartilhamento">
-            <h3>3. Compartilhamento de Dados com Terceiros</h3>
-            <p>O GPEx <strong>não compartilha, não vende e não transfere</strong> quaisquer dados do usuário para terceiros, parceiros comerciais, redes de publicidade ou servidores externos.</p>
-            <p>O aplicativo não possui sistema de anúncios, não integra SDKs de rastreamento e não realiza coleta analítica de comportamento de uso.</p>
+            <h3>3. Anúncios e Serviços de Terceiros (Google AdMob)</h3>
+            <p>Para continuar sendo oferecido gratuitamente aos motoristas, o GPEx exibe anúncios por meio do serviço <strong>Google AdMob</strong> (fornecido pela Google LLC).</p>
+            <ul>
+                <li><strong>Dados tratados pelo SDK do Google AdMob:</strong> Para exibir anúncios, limitar a frequência de exibição, medir desempenho e prevenir fraudes ou cliques inválidos, o SDK do Google AdMob pode coletar e processar automaticamente identificadores de publicidade do dispositivo (como o ID de Publicidade do Android), endereço IP (que pode indicar localização aproximada), informações técnicas do aparelho e dados de interação ou diagnóstico com os anúncios.</li>
+                <li><strong>Nenhum dado das suas corridas é compartilhado:</strong> O GPEx <strong>nunca envia, compartilha ou vende</strong> informações lidas da sua tela, valores de ofertas, rotas ou configurações pessoais para o Google AdMob ou para qualquer terceiro.</li>
+                <li><strong>Preferências de anúncios:</strong> O usuário pode gerenciar ou redefinir o ID de publicidade e desativar a personalização de anúncios diretamente nas configurações do Android (<em>Configurações &gt; Privacidade / Google &gt; Anúncios</em>) ou em <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a>.</li>
+                <li><strong>Política do Google:</strong> Para mais informações sobre como o Google utiliza dados quando você usa aplicativos parceiros, consulte a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a> e a página <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Como o Google usa informações de sites ou apps</a>.</li>
+            </ul>
         </div>
 
         <div class="card">
             <h3>4. Permissões Solicitadas</h3>
-            <p>O GPEx solicita as seguintes permissões do sistema Android, todas indispensáveis ao seu funcionamento:</p>
+            <p>O GPEx solicita as seguintes permissões do sistema Android para o seu funcionamento:</p>
             <ul>
-                <li><strong>Serviço de Acessibilidade:</strong> Utilizado para capturar e interpretar as informações textuais das ofertas de viagens, permitindo o cálculo automatizado de rentabilidade.</li>
+                <li><strong>Serviço de Acessibilidade:</strong> Utilizado exclusivamente para capturar e interpretar as informações textuais das ofertas de viagens, permitindo o cálculo automatizado de rentabilidade.</li>
                 <li><strong>Sobreposição de tela (System Alert Window):</strong> Necessário para exibir o menu flutuante e o semáforo de ganhos sobre a interface de outros aplicativos.</li>
                 <li><strong>Ignorar otimização de bateria:</strong> Garante que o serviço de leitura permaneça ativo em segundo plano sem ser encerrado pelo sistema operacional.</li>
-                <li><strong>Notificações:</strong> Permite a exibição dos resumos de oferta no painel de notificações do dispositivo.</li>
+                <li><strong>Notificações:</strong> Permite a exibição dos resumos de oferta e alertas operacionais no painel de notificações do dispositivo.</li>
+                <li><strong>Acesso à Internet e Estado da Rede:</strong> Necessário para o carregamento dos anúncios do Google AdMob, verificação de atualizações do aplicativo e sincronização técnica.</li>
             </ul>
         </div>
 
@@ -194,7 +206,7 @@
 
         <div class="card">
             <h3>6. Contato</h3>
-            <p>Caso tenha dúvidas, sugestões ou necessite de esclarecimentos adicionais sobre esta Política de Privacidade, entre em contato por meio do e-mail de suporte disponibilizado na ficha oficial do aplicativo na Google Play Store.</p>
+            <p>Caso tenha dúvidas, sugestões ou necessite de esclarecimentos adicionais sobre esta Política de Privacidade, entre em contato pelo e-mail <a href="mailto:setortec.gpex@gmail.com">setortec.gpex@gmail.com</a> ou pela ficha oficial do aplicativo na Google Play Store.</p>
         </div>
 
         <footer>
